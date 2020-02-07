@@ -1,0 +1,1 @@
+This github repository contains the code associated with the paper _"Stochastic Optimization for Material Requirements Planning"_ currently under review.
